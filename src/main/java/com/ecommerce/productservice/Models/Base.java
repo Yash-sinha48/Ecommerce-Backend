@@ -1,9 +1,15 @@
 package com.ecommerce.productservice.Models;
 
-import java.util.Date;
+import lombok.Getter;
+import lombok.Setter;
 
-public class BaseModel {
+import java.util.Date;
+@Getter
+@Setter
+public class Base {
     private long id;
     private Date createdAt;
     private Date updatedAt;
+
+
 }

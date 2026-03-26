@@ -5,10 +5,12 @@ import lombok.Setter;
 
 @Getter
 @Setter
-public class Product extends BaseModel {
+public class Product extends Base {
 
-    private String tittle;
+    private String title;
     private double price;
     private Category category;
+
+
 
 }
